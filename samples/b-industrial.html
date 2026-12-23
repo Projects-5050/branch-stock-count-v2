@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1e3a8a">
+<meta name="robots" content="noindex">
+<title>جرد الفروع · عينة B</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;700;800&family=Tajawal:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#eef2f8; --surface:#ffffff; --ink:#0f1b33; --muted:#4b5b78; --line:#c9d3e6;
+  --accent:#1d4ed8; --accent-ink:#ffffff;
+  --q:#fde047; --a:#93c5fd; --eq:#fca5a5;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Tajawal,system-ui,sans-serif;font-size:16px;line-height:1.6}
+.top{background:var(--ink);color:#fff}
+.top .in{max-width:1200px;margin:0 auto;padding:18px 16px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+.top b{font-family:"Noto Kufi Arabic",sans-serif;font-size:20px}
+.top small{color:#b8c6e4;display:block;font-size:14px}
+.steps{display:flex;gap:6px;flex-wrap:wrap}
+.steps button{min-height:44px;padding:8px 14px;border:1px solid #3a4d7a;background:transparent;color:#dbe4f7;border-radius:8px;font:inherit;cursor:pointer}
+.steps button[aria-current="step"]{background:#fff;color:var(--ink);border-color:#fff;font-weight:700}
+.steps button:focus-visible,input:focus-visible,button:focus-visible{outline:2px solid #93c5fd;outline-offset:2px}
+main{max-width:1200px;margin:0 auto;padding:20px 16px 48px}
+h1{font-family:"Noto Kufi Arabic",sans-serif;font-size:clamp(1.6rem,1.1rem + 2vw,2.25rem);margin:0 0 6px;font-weight:800}
+.sub{color:var(--muted);margin:0 0 18px}
+.bar{display:grid;gap:10px;grid-template-columns:1fr;background:var(--surface);border:1px solid var(--line);padding:14px;border-radius:12px}
+@media(min-width:800px){.bar{grid-template-columns:2fr 1fr 1fr auto;align-items:end}}
+label{display:grid;gap:4px;font-size:14px;color:var(--muted);font-weight:500}
+input{min-height:44px;padding:8px 12px;border:1px solid #9aa9c8;border-radius:8px;font:inherit;color:var(--ink);background:#fff;width:100%}
+.go{min-height:44px;padding:8px 18px;border:0;border-radius:8px;background:var(--accent);color:var(--accent-ink);font:inherit;font-weight:700;cursor:pointer}
+.key{display:flex;flex-wrap:wrap;gap:8px 14px;margin:14px 0;font-size:14px;color:var(--muted)}
+.key i{display:inline-block;width:14px;height:14px;border:1px solid #0f1b33;margin-inline-end:6px;vertical-align:-2px}
+.grid{background:var(--surface);border:1px solid var(--line);border-radius:12px;overflow-x:auto}
+table{width:100%;min-width:680px;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th{background:var(--ink);color:#fff;font-weight:500;font-size:14px;padding:12px 14px;text-align:start;white-space:nowrap}
+td{padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+.n{text-align:end}
+.ltr{direction:ltr;unicode-bidi:isolate}
+tr.hq td{background:var(--q)}
+tr.ha td{background:var(--a)}
+tr.he td{background:var(--eq)}
+tr.hq td:first-child{box-shadow:inset 6px 0 0 #a16207}
+tr.ha td:first-child{box-shadow:inset 6px 0 0 #1d4ed8}
+tr.he td:first-child{box-shadow:inset 6px 0 0 #b91c1c}
+tfoot td{font-weight:700;background:#e4eaf6;border-bottom:0}
+.note{font-size:14px;color:var(--muted);margin-top:12px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in">
+  <div><small>فريج بن عاقول · جست بنز</small><b>جرد الفروع</b></div>
+  <nav class="steps" aria-label="المراحل">
+    <button type="button">١ · العد</button>
+    <button type="button" aria-current="step">٢ · الإجماليات</button>
+    <button type="button">٣ · الأصناف</button>
+  </nav>
+</div></header>
+
+<main>
+  <h1>إجماليات المخزون</h1>
+  <p class="sub">حدّد النطاق الزمني ثم ابحث عن الصنف.</p>
+
+  <section class="bar" aria-label="تصفية">
+    <label>بحث<input type="search" placeholder="اسم الصنف"></label>
+    <label>من<input type="date" value="2026-12-01" class="ltr"></label>
+    <label>إلى<input type="date" value="2026-12-22" class="ltr"></label>
+    <button class="go" type="button">تطبيق</button>
+  </section>
+
+  <div class="key" aria-label="مفتاح الألوان">
+    <span><i style="background:#fde047"></i>أعلى كمية</span>
+    <span><i style="background:#93c5fd"></i>أعلى مبلغ</span>
+    <span><i style="background:#fca5a5"></i>نفس الترتيب</span>
+  </div>
+
+  <div class="grid">
+    <table>
+      <thead><tr><th>الصنف</th><th class="n">سيترا</th><th class="n">زينج</th><th class="n">عالي ستور</th><th class="n">الكمية</th><th class="n">المبلغ (د.ب)</th></tr></thead>
+      <tbody>
+        <tr class="hq"><td>WHITE RICE</td><td class="n ltr">40</td><td class="n ltr">35</td><td class="n ltr">12</td><td class="n ltr">87</td><td class="n ltr">26.100</td></tr>
+        <tr class="ha"><td>TEA TQI</td><td class="n ltr">6</td><td class="n ltr">4</td><td class="n ltr">2</td><td class="n ltr">12</td><td class="n ltr">132.000</td></tr>
+        <tr><td>SUGAR</td><td class="n ltr">14</td><td class="n ltr">9</td><td class="n ltr">5</td><td class="n ltr">28</td><td class="n ltr">40.040</td></tr>
+        <tr class="he"><td>CHICKEN BREAST</td><td class="n ltr">3</td><td class="n ltr">2</td><td class="n ltr">1</td><td class="n ltr">6</td><td class="n ltr">95.700</td></tr>
+        <tr><td>EGG</td><td class="n ltr">5</td><td class="n ltr">8</td><td class="n ltr">3</td><td class="n ltr">16</td><td class="n ltr">19.200</td></tr>
+      </tbody>
+      <tfoot><tr><td>الإجمالي</td><td class="n ltr">68</td><td class="n ltr">58</td><td class="n ltr">23</td><td class="n ltr">149</td><td class="n ltr">313.040</td></tr></tfoot>
+    </table>
+  </div>
+  <p class="note">بيانات تجريبية للعرض فقط.</p>
+</main>
+</body>
+</html>
